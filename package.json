@@ -53,7 +53,7 @@
     "@babel/cli": "7.29.17",
     "@babel/core": "7.29.17",
     "@babel/plugin-transform-class-properties": "^7.28.6",
-    "@babel/plugin-transform-runtime": "7.29.17",
+    "@babel/plugin-transform-runtime": "7.29.18",
     "@babel/preset-env": "7.29.17",
     "assert": "2.1.0",
     "async-test-util": "2.5.0",
