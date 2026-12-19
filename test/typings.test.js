@@ -97,6 +97,27 @@ describe('typings.test.ts', () => {
                 await transpileCode(code);
             });
         });
+        describe('.util', () => {
+            it('usage', async () => {
+                const code = `
+                    (async()=>{
+                        const bytes: Uint8Array = EthCryptoAll.util.hexToUnit8Array('0102');
+                        const hex: string = EthCryptoAll.util.uint8ArrayToHex(bytes);
+                    })();
+                `;
+                await transpileCode(code);
+            });
+        });
+        describe('.hash.SIGN_PREFIX', () => {
+            it('usage', async () => {
+                const code = `
+                    (async()=>{
+                        const prefix: string = EthCryptoAll.hash.SIGN_PREFIX;
+                    })();
+                `;
+                await transpileCode(code);
+            });
+        });
         describe('rawTx', () => {
             /**
              * @link https://github.com/pubkey/eth-crypto/issues/20
