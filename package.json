@@ -51,7 +51,7 @@
   "homepage": "https://github.com/pubkey/eth-crypto#readme",
   "devDependencies": {
     "@babel/cli": "7.29.20",
-    "@babel/core": "7.29.20",
+    "@babel/core": "7.29.21",
     "@babel/plugin-transform-class-properties": "^7.28.6",
     "@babel/plugin-transform-runtime": "7.29.20",
     "@babel/preset-env": "7.29.20",
