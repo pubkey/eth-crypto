@@ -98,6 +98,7 @@ export type TypedValue = {
 };
 
 type hashType = {
+    SIGN_PREFIX: string;
     keccak256(params: string | TypedValue[]): string;
 };
 export const hash: hashType;
@@ -105,6 +106,8 @@ export const hash: hashType;
 type utilType = {
     removeLeading0x(str: string): string;
     addLeading0x(str: string): string;
+    uint8ArrayToHex(arr: Uint8Array): string;
+    hexToUnit8Array(str: string): Uint8Array;
 };
 export const util: utilType;
 
